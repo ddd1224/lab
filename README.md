@@ -1,4 +1,4 @@
-# lab 用户管理项目
+本项目用于实验三 Git 协作与持续集成演示（功能分支修改）。
 
 ## 项目结构
 - `lab`：Spring Boot 后端（Maven），提供 `/api/users` RESTful 接口
